@@ -241,7 +241,7 @@ Show # Najcennejsia mena
 	MinimapIcon 0 Red Star
 
 Show # Cenna mena
-	BaseType == "Exalted Orb" "Chaos Orb" "Regal Orb" "Orb of Alchemy" "Vaal Orb" "Artificer's Orb" "Gemcutter's Prism" "Orb of Chance" "Greater Exalted Orb" "Perfect Regal Orb" "Perfect Chaos Orb"
+	BaseType == "Exalted Orb" "Arcanist's Etcher" "Chaos Orb" "Regal Orb" "Orb of Alchemy" "Vaal Orb" "Artificer's Orb" "Gemcutter's Prism" "Orb of Chance" "Greater Exalted Orb" "Perfect Regal Orb" "Perfect Chaos Orb"
 	SetFontSize 42
 	SetTextColor 255 240 180 255
 	SetBorderColor 255 200 0 255
