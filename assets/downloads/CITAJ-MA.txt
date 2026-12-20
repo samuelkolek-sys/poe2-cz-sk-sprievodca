@@ -38,6 +38,8 @@ Co filtre robia
 - Heavy Belt, Sorcerous Tiara a Utility Belt su zvyraznene
   tyrkysovo: velky popisok, svetelny luc, diamant na minimape
   a tichy zvuk.
+- Glassblower's Bauble je zvyrazneny ako Exalted Orb:
+  zlty popisok, svetelny luc, kruh na minimape a zvuk.
 - Waystony: tier 14+ najvacsie, 10-13 stredne, ostatne normalne.
 - Rare sperky su vzdy velke. Rare zbrane a brnenie pre tvoju
   postavu su najvacsie s farebnym ramom postavy.
