@@ -35,6 +35,9 @@ Co filtre robia
   su velke a svietia, cenna mena ma aj zvuk a bodku na minimape.
 - Zlato nema zvuk, bodku na minimape ani svetelny luc;
   popisok na zemi zostava a velke kopy su vyraznejsie.
+- Heavy Belt, Sorcerous Tiara a Utility Belt su zvyraznene
+  tyrkysovo: velky popisok, svetelny luc, diamant na minimape
+  a tichy zvuk.
 - Waystony: tier 14+ najvacsie, 10-13 stredne, ostatne normalne.
 - Rare sperky su vzdy velke. Rare zbrane a brnenie pre tvoju
   postavu su najvacsie s farebnym ramom postavy.
