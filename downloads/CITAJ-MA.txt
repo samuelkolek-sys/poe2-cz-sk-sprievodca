@@ -1,8 +1,19 @@
+PoE2 LOOT FILTRE PRE KAZDU POSTAVU
 ==========================================================
 
 Co je v baliku
 --------------
 10 filtrov, pre kazdu postavu osobitne:
+  PoE2-Sorceress.filter     - wand/staff + focus, Energy Shield
+  PoE2-Witch.filter         - sceptre/wand/staff + focus, Energy Shield
+  PoE2-Ranger.filter        - bow + quiver, Evasion
+  PoE2-Huntress.filter      - spear + buckler, Evasion
+  PoE2-Mercenary.filter     - crossbow, Armour + Evasion
+  PoE2-Monk.filter          - quarterstaff, Evasion + Energy Shield
+  PoE2-Warrior.filter       - mace + shield, Armour
+  PoE2-Druid.filter         - talisman/staff/sceptre + focus, Armour + Energy Shield
+  PoE2-Duelist.filter       - sword + shield/buckler, Armour + Evasion
+  PoE2-Shadow.filter        - dagger/claw/trap, Evasion + Energy Shield
 
 Ako nainstalovat (Windows)
 --------------------------
@@ -14,6 +25,7 @@ Ako nainstalovat (Windows)
    Najistejsie: v hre Options > Game, pri Item Filter je ikona
    priecinka - ta otvori presne spravny priecinok.
 3. V hre: Escape > Options > Game > Item Filter
+   a vyber filter pre svoju postavu (napr. PoE2-Sorceress).
    Ak ho v zozname nevidis, klikni na refresh tlacidlo vedla zoznamu.
 4. Ked prepnes postavu, prepni aj filter.
 
@@ -21,6 +33,8 @@ Co filtre robia
 ---------------
 - Unikaty, cenna mena, uncut gemy, runy/soul cores, essencie/omeny
   su velke a svietia, cenna mena ma aj zvuk a bodku na minimape.
+- Zlato nema zvuk, bodku na minimape ani svetelny luc;
+  popisok na zemi zostava a velke kopy su vyraznejsie.
 - Waystony: tier 14+ najvacsie, 10-13 stredne, ostatne normalne.
 - Rare sperky su vzdy velke. Rare zbrane a brnenie pre tvoju
   postavu su najvacsie s farebnym ramom postavy.
@@ -35,9 +49,10 @@ Co filtre robia
 Dolezite upozornenia
 --------------------
 - Filter nevie citat mody predmetu. Rare zbran pre tvoju postavu
-  moze byt aj slaba - skontroluj ju nasim Crafting Toolom.
+  moze byt aj slaba - skontroluj ju Crafting Toolom.
 - Ceny sa menia kazdu ligu; filter netriedi unikaty/menu podla
   presnej ceny ako NeverSink. Ak chces ekonomicke triedenie,
   pouzi NeverSink; tento filter je sity na tvoje postavy.
 - Po vacsom patchi hry mozu pribudnut nove triedy predmetov;
-  a filtre aktualizujeme.
+  bezpecnostne pravidlo na konci ich ukaze, ale filtre
+  bude treba aktualizovat.
