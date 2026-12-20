@@ -84,6 +84,16 @@ Show # Vybrane baze: Heavy Belt, Sorcerous Tiara, Utility Belt - tyrkysove, tich
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
+Show # Glassblower's Bauble - ako Exalted Orb
+	BaseType == "Glassblower's Bauble"
+	SetFontSize 42
+	SetTextColor 255 240 180 255
+	SetBorderColor 255 200 0 255
+	SetBackgroundColor 60 40 0 255
+	PlayAlertSound 2 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Circle
+
 
 Show # Klúče (Reliquary Key, Vault Key a pod.) - najvacsie, zvuk, bodka na mape
 	BaseType "Key"
